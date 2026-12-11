@@ -1,4 +1,4 @@
-Leading engineering at [Terac](terac.com)
+Leading engineering at [Terac](https://terac.com)
 
 From Uruguay, based in San Francisco
 
