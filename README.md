@@ -1,5 +1,3 @@
-Leading engineering at [Terac](https://terac.com)
+Originally from Uruguay, now in San Francisco.
 
-From Uruguay, based in San Francisco
-
-Outside of work I spend time on music, coffee, and inline skating
+I play drums, skate, and have a habit of turning minor inconveniences into [side projects](https://github.com/brainsaysno/keyboard).
